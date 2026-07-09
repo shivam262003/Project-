@@ -1,0 +1,6 @@
+{
+  "name": "Daily Streak",
+  "description": "A clean, modern, and mobile-responsive habit tracking and streak builder application with local persistence, stats dashboards, and light/dark theme support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
